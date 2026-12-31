@@ -35,7 +35,7 @@ A Windows desktop application for managing a clinic's patients, doctors, appoint
 **Requirements:** Windows, Visual Studio with the **.NET desktop development** workload, and the .NET Framework 4.0 targeting pack.
 
 1. Clone the repository.
-2. Open `clinic-management-system/spring 2026 saif zain.sln`.
+2. Open `clinic-management-system/spring 2026`.
 3. Restore NuGet packages (right-click the solution → **Restore NuGet Packages**).
 4. Press **F5** to run.
 
