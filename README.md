@@ -1,6 +1,36 @@
-<img width="591" height="1280" alt="photo_5992297256117276060_y" src="https://github.com/user-attachments/assets/dc01c677-b013-48ca-9624-3a962396f8cc" />
-<img width="1920" height="1080" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/f4da9291-a1ad-4ea0-90ec-d34c48b3d32d" />
-<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/5e1b503c-5498-45b0-a720-5ad905834d37" />
-<img width="1920" height="1080" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/b4bd63ca-bac8-4ffd-b99b-a084acacb237" />
-<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/9375f03f-1985-46f8-bc64-bd1ac94f483f" />
-<img width="1920" height="1080" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/f1907cce-0a1f-4099-a74b-049f52bb921e" />
+<div align="center">
+
+# Hi 👋 I'm Zain Alabdeen Alshaer
+
+**Web Developer | React & Python | Computer Vision Enthusiast**
+
+</div>
+
+## 🚀 About Me
+
+- I develop responsive web applications using **React** and **Flask**
+- I am currently working on **computer vision** projects for image diagnosis
+- I enjoy transforming ideas into practical, interactive solutions
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,sqlite,python,tensorflow,opencv,sklearn,flask,react,js,vite,html,css,git,github" alt="Tech stack" />
+</p>
+
+## 📌 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [ASL Gesture Recognition](https://github.com/2005zainalshaer2005-afk/ASL-Gesture-Recognition-MobileNetV2) | Classifies 22 sign language gestures with transfer learning | TensorFlow, MobileNetV2 |
+| [Medical NLP Expert System](https://github.com/2005zainalshaer2005-afk/medical-nlp-expert-system) | Symptom analysis and disease suggestion from natural language | Prolog, NLP |
+| [Clinic Management System](https://github.com/2005zainalshaer2005-afk/clinic-management-system) | Desktop system for patients, appointments, billing and reports | C#, SQLite |
+| [Smart Farm](https://github.com/2005zainalshaer2005-afk/smart-farm) | An interactive IoT simulation for smart irrigation, greenhouse control and drone crop care | React, Flask, SVG |
+
+<p align="center">
+  <img src="demo.gif" width="700" alt="Smart Farm demo" />
+</p>
+
+## 📫 Contact
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2005zainalshaer2005@gmail.com)
