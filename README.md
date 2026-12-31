@@ -51,6 +51,6 @@ The database file `Clinic.db` is created automatically.
 
 ## 👥 Authors
 
-Developed by **Zain Alabdeen Alshaer** and **Saif**.
+Developed by **Zain Alabdeen Alshaer** .
 
 Contact: [2005zainalshaer2005@gmail.com](mailto:2005zainalshaer2005@gmail.com)
