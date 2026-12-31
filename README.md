@@ -7,7 +7,7 @@ A Windows desktop application for managing a clinic's patients, doctors, appoint
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
 <p align="center">
-  <img src="screenshots/login.png" width="800" alt="Login screen" />
+  <img src="clinic-management-system/screenshots/login.png" width="800" alt="Login screen" />
 </p>
 
 ## ✨ Features
@@ -24,18 +24,18 @@ A Windows desktop application for managing a clinic's patients, doctors, appoint
 
 | Patient Registration | Doctors Management |
 |---|---|
-| ![Patient](screenshots/patient.png) | ![Doctors](screenshots/doctors.png) |
+| ![Patient](clinic-management-system/screenshots/patient.png) | ![Doctors](clinic-management-system/screenshots/doctors.png) |
 
 | Book Appointment | Reports |
 |---|---|
-| ![Appointment](screenshots/appointment.png) | ![Reports](screenshots/reports.png) |
+| ![Appointment](clinic-management-system/screenshots/appointment.png) | ![Reports](clinic-management-system/screenshots/reports.png) |
 
 ## 🚀 Getting Started
 
 **Requirements:** Windows, Visual Studio with the **.NET desktop development** workload, and the .NET Framework 4.0 targeting pack.
 
 1. Clone the repository.
-2. Open `spring 2026 saif zain.sln`.
+2. Open `clinic-management-system/spring 2026 saif zain.sln`.
 3. Restore NuGet packages (right-click the solution → **Restore NuGet Packages**).
 4. Press **F5** to run.
 
